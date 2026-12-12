@@ -47,8 +47,8 @@
     "published_pairs.ipynb": "published_pairs.csv"
   },
   "pins": {
-    "analysis/observed_scores.ipynb": "5cd2f5809b2a00d63084c742810df639b0348a3e414a74e798affc645785857c",
-    "analysis/published_pairs.ipynb": "9dd32bf1687547e0f9f457423ebf50490654ec7e02acbd3d189d130d6d4e648f",
+    "analysis/observed_scores.ipynb": "c2246bcaede311f808822d1e46798396e9e836d587c0619a54b8e15660f26806",
+    "analysis/published_pairs.ipynb": "ca29d53cf09f1c5ebf6e255d11987d01c2108fef8d5920bf76c48436df447c42",
     "evidence/README.md": "e193507a0ced76802c41eb516ea87e1d447e414d108fcb4cda0654aad033f48e",
     "evidence/notebook_inventory.json": "01eb3cca4a99b6b46303f1c0eeb82d44e24c33b7d9f4758c01be43f6658521df",
     "evidence/observed_scores.csv": "807f44eed1b55c7360c1c5c873e3c4c54c3a5e846115f6efbc484b7fdd1c17d4",
