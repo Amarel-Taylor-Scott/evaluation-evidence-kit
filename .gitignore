@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+*.bin
+*.zip
+*.html
+*.parquet
+*.sqlite
+*.db
+raw/
+private/
+reports/

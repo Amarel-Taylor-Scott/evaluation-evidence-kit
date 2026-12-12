@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teleion claims review"
+  short_description: "Check every published claim against recorded evidence"
+  default_prompt: "Use $teleion-claims-review to check Teleion benchmark copy and remove claims the evidence cannot support."

@@ -1,0 +1,212 @@
+[
+  {
+    "repo": "dagster-io/dagster",
+    "topic": "DAG",
+    "use": "Gate dependent stages on successful checks of their upstream assets.",
+    "url": "https://github.com/dagster-io/dagster/blob/master/README.md",
+    "readme_blob": "cfde4bc11893d8569289ea95da725b27b804ae7e"
+  },
+  {
+    "repo": "Netflix/metaflow",
+    "topic": "DAG",
+    "use": "Make individual steps restartable while preserving their inputs.",
+    "url": "https://github.com/Netflix/metaflow/blob/master/README.md",
+    "readme_blob": "ce8443b67ffb1d538091e93ffd59ae69331a08ab"
+  },
+  {
+    "repo": "UKGovernmentBEIS/inspect_ai",
+    "topic": "Evaluation",
+    "use": "Separate task, solver and scoring code. Keep a log that can be rescored offline.",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/README.md",
+    "readme_blob": "af29f239170e89831c2d3cf7d1b71a70ca0faabf"
+  },
+  {
+    "repo": "UKGovernmentBEIS/inspect_evals",
+    "topic": "Evaluation",
+    "use": "Publish a repeatable task definition with per-task documentation and tests.",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/main/README.md",
+    "readme_blob": "2a072d4f99b921252bd0324d9eb737b3aa6b76a2"
+  },
+  {
+    "repo": "stanford-crfm/helm",
+    "topic": "Evaluation",
+    "use": "Show several metrics on the same population, including failures, cost and coverage.",
+    "url": "https://github.com/stanford-crfm/helm/blob/main/README.md",
+    "readme_blob": "b33a522cd4e95d06eeded2f11f65d3ab18438365"
+  },
+  {
+    "repo": "huggingface/lighteval",
+    "topic": "Evaluation",
+    "use": "Keep backend choice separate from evaluation definitions and result comparison.",
+    "url": "https://github.com/huggingface/lighteval/blob/main/README.md",
+    "readme_blob": "d4a0dcb1894a0ae8a070ef524dc986d041087b99"
+  },
+  {
+    "repo": "swe-bench/SWE-bench",
+    "topic": "Evaluation",
+    "use": "Tie each task to an actual artifact revision and record the environment used to check it.",
+    "url": "https://github.com/SWE-bench/SWE-bench/blob/main/README.md",
+    "readme_blob": "67b0dcc8c3fa5255b0d027795affc2e93a7c10a9"
+  },
+  {
+    "repo": "harbor-framework/harbor",
+    "topic": "Evaluation",
+    "use": "Preserve the task and verifier boundary when packaging a workflow. A container cannot demonstrate validity.",
+    "url": "https://github.com/harbor-framework/harbor/blob/main/README.md",
+    "readme_blob": "f92e1003bf35ed646d07b56e5a1f76d08ef5dcd6"
+  },
+  {
+    "repo": "openai/evals",
+    "topic": "Evaluation",
+    "use": "Separate reusable evaluation definitions from individual examples and providers.",
+    "url": "https://github.com/openai/evals/blob/main/README.md",
+    "readme_blob": "b6d57c76ee5b1361834b415ffbb63bb9c5f3ff68"
+  },
+  {
+    "repo": "EleutherAI/lm-evaluation-harness",
+    "topic": "Exposure",
+    "use": "Test overlap with known source corpora before defining a private split. An absence of matches cannot certify freshness.",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/README.md",
+    "readme_blob": "ab1748e4802f7aad0127d14e9353c6385861d6b2"
+  },
+  {
+    "repo": "Ayubjon/decontam",
+    "topic": "Exposure",
+    "use": "Screen for possible corpus overlap and keep an exclusion record rather than rewriting source text.",
+    "url": "https://github.com/Ayubjon/decontam/blob/main/README.md",
+    "readme_blob": "db96ffbc47c6a0d351833fe805a8ffa954730e4b"
+  },
+  {
+    "repo": "mlcommons/croissant",
+    "topic": "Lineage",
+    "use": "Describe files, records and their relationships in a machine-readable manifest.",
+    "url": "https://github.com/mlcommons/croissant/blob/main/README.md",
+    "readme_blob": "a0973fac852d74bd21406366fd074efed11bb64c"
+  },
+  {
+    "repo": "OpenLineage/OpenLineage",
+    "topic": "Lineage",
+    "use": "Distinguish a job definition, a particular run and the datasets it used.",
+    "url": "https://github.com/OpenLineage/OpenLineage/blob/main/README.md",
+    "readme_blob": "8044cfcc257de4b38b6fd1c239a2d508607b080e"
+  },
+  {
+    "repo": "treeverse/lakeFS",
+    "topic": "Lineage",
+    "use": "Keep a frozen release separate from candidate source updates.",
+    "url": "https://github.com/treeverse/lakeFS/blob/master/README.md",
+    "readme_blob": "8a83ac401f8c4e3eb4eb6d2824014b88453a6029"
+  },
+  {
+    "repo": "evidentlyai/evidently",
+    "topic": "Monitoring",
+    "use": "Compare data quality across dated runs. Block comparisons when a source changes unexpectedly.",
+    "url": "https://github.com/evidentlyai/evidently/blob/main/README.md",
+    "readme_blob": "fabe5d656f71a6fe34088f4f71917e5f93ea956b"
+  },
+  {
+    "repo": "langfuse/langfuse",
+    "topic": "Monitoring",
+    "use": "Link a run, its input version and feedback. Never export private prompt text by default.",
+    "url": "https://github.com/langfuse/langfuse/blob/main/README.md",
+    "readme_blob": "69740e1cd84ec0c7790187a27483eee406c975a2"
+  },
+  {
+    "repo": "Arize-ai/phoenix",
+    "topic": "Monitoring",
+    "use": "Keep retrieval observations separate from end-to-end agent outcomes.",
+    "url": "https://github.com/Arize-ai/phoenix/blob/main/README.md",
+    "readme_blob": "1c1fdb32123b2bbe342ffcb5ee349c4177df16b4"
+  },
+  {
+    "repo": "comet-ml/opik",
+    "topic": "Monitoring",
+    "use": "Find a failing trace from an experiment comparison without losing its context.",
+    "url": "https://github.com/comet-ml/opik/blob/main/README.md",
+    "readme_blob": "f5c7dd7f1d145f56816250efc4416bbc39dd1fbb"
+  },
+  {
+    "repo": "mlflow/mlflow",
+    "topic": "Monitoring",
+    "use": "Associate execution parameters, environment and artifacts with a recorded run.",
+    "url": "https://github.com/mlflow/mlflow/blob/master/README.md",
+    "readme_blob": "06ee84213350ca0d24d71b0df65ac547e290679c"
+  },
+  {
+    "repo": "open-telemetry/semantic-conventions",
+    "topic": "Monitoring",
+    "use": "Use consistent, minimal event fields. Do not add sensitive text to logs.",
+    "url": "https://github.com/open-telemetry/semantic-conventions/blob/main/README.md",
+    "readme_blob": "6fe41f1cd7f82ae14edfe71c1a0f081dda82dcfc"
+  },
+  {
+    "repo": "langwatch/langwatch",
+    "topic": "Monitoring",
+    "use": "Compare evaluation evidence against authorized operational traces before making deployment claims.",
+    "url": "https://github.com/langwatch/langwatch/blob/main/README.md",
+    "readme_blob": "5d6e80c553c06354d3c1c4c90578471ea6eb0a5a"
+  },
+  {
+    "repo": "open-policy-agent/opa",
+    "topic": "Policy",
+    "use": "Express eligibility separately from score computation. Reject unrecognized scope.",
+    "url": "https://github.com/open-policy-agent/opa/blob/main/README.md",
+    "readme_blob": "860399b5b7ac265f89508796831990a45eb485c4"
+  },
+  {
+    "repo": "in-toto/attestation",
+    "topic": "Policy",
+    "use": "Tie an assertion to the digest of its subject. Record who made a decision outside any automated check.",
+    "url": "https://github.com/in-toto/attestation/blob/main/README.md",
+    "readme_blob": "9feeef9cbfc2b55df00dcfb2a903afd18ce08366"
+  },
+  {
+    "repo": "pydantic/pydantic",
+    "topic": "Policy",
+    "use": "Validate input shape before using a record. A valid shape alone says nothing about origin.",
+    "url": "https://github.com/pydantic/pydantic/blob/main/README.md",
+    "readme_blob": "a34e7ed34249a7eb8615514ad87ebe49b9dcc9de"
+  },
+  {
+    "repo": "promptfoo/promptfoo",
+    "topic": "Regression",
+    "use": "Run known comparisons in continuous integration, without generating new examples.",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/README.md",
+    "readme_blob": "2a56017c2609e3a92d7d5539147c9c7e620a3420"
+  },
+  {
+    "repo": "tap222/assay-evals",
+    "topic": "Regression",
+    "use": "Describe which original observations changed, even if the aggregate stayed the same.",
+    "url": "https://github.com/tap222/assay-evals/blob/main/README.md",
+    "readme_blob": "7a564f7419c65c192276cdc1440994c2ea43088f"
+  },
+  {
+    "repo": "hidai25/eval-view",
+    "topic": "Regression",
+    "use": "Compare behavior snapshots across releases, including tool decisions where relevant.",
+    "url": "https://github.com/hidai25/eval-view/blob/main/README.md",
+    "readme_blob": "2cfc03bec33b24ff4914c46a1de0f318e0891c88"
+  },
+  {
+    "repo": "meridianlabs-ai/inspect_scout",
+    "topic": "Review",
+    "use": "Inspect existing transcripts separately from generating more responses. Keep raw traces with the custodian.",
+    "url": "https://github.com/meridianlabs-ai/inspect_scout/blob/main/README.md",
+    "readme_blob": "5e7438d29f4ecab4ed1812cedffd0b7eaec7aed0"
+  },
+  {
+    "repo": "mlcommons/modelbench",
+    "topic": "Review",
+    "use": "Keep a detailed safety report separate from an aggregate score.",
+    "url": "https://github.com/mlcommons/modelbench/blob/main/README.md",
+    "readme_blob": "2c5df36b09e2e31a84ff32b96a5041323892eba6"
+  },
+  {
+    "repo": "Cleanlab/cleanlab",
+    "topic": "Review",
+    "use": "Route possible duplicate and label problems to review. Preserve the original decision.",
+    "url": "https://github.com/cleanlab/cleanlab/blob/master/README.md",
+    "readme_blob": "798062f5b6ce565005171069e649b2fb3140e058"
+  }
+]

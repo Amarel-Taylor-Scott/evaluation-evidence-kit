@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teleion benchmark provenance"
+  short_description: "Trace real prompts, replies and grades to their sources"
+  default_prompt: "Use $teleion-benchmark-provenance to verify source eligibility before building or scoring a Teleion benchmark."
