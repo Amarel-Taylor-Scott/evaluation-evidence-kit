@@ -2,11 +2,15 @@
 
 **Can another reviewer reproduce the number in the report?**
 
-This repository shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). Our first benchmark is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/) that anyone can check.
+This repository shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). Our first benchmark is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/investigation/) that anyone can check.
 
 [North Star](NORTH_STAR.md) · [Study designs and research](docs/DESIGN_CHOICES.md) · [30 projects compared](docs/FRAMEWORKS.md) · [Maintenance](docs/MAINTENANCE.md)
 
 [Replay the fixed set or draw random sets](selection/SAMPLING.md) · [Check the design against 14 failure modes](DESIGN.md)
+
+## A separate study you can check
+
+On a workplace hazards question, two models chose the agency’s paired answer in one and five orders out of six. [Inspect the selections](https://amarel-taylor-scott.github.io/orders/) and [run the standard-library replay](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark/tree/main/orders). That companion study has its own manifest and tests. The frozen checks here still cover the original studies.
 
 ## Run it offline
 
