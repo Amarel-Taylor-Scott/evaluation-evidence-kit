@@ -181,6 +181,29 @@ def check(base=BASE, refresh=False, attachment=None):
             "lost attempts",
         )
         receipt["selection"] = measured
+        repeated = json.loads(run(base, "selection/trials.py"))
+        require(
+            repeated == read(base / "selection/repeated_results.json"),
+            "repeated observations do not reproduce",
+        )
+        receipt["repeated_selection"] = repeated
+        fixed = json.loads(run(base, "selection/draws.py"))
+        plan = read(base / "selection/sampling_grid.json")
+        require(plan["edition"] == policy["release"], "sampling edition drift")
+        sample = run(base, "selection/draws.py", "--mode", plan["repeat_mode"])
+        require(
+            hashlib.sha256((sample + "\n").encode()).hexdigest()
+            == policy["sample_report_sha256"],
+            "draws changed",
+        )
+        for key, values in repeated["measured"].items():
+            require(
+                fixed["measured"][key]["equal_set_mean"] == values["mean_per_question"],
+                "fixed score drift",
+            )
+        receipt["matched_sets"] = {
+            k: v for k, v in json.loads(sample).items() if k != "draws"
+        }
 
     def claims():
         summary = tables(base)
@@ -191,6 +214,7 @@ def check(base=BASE, refresh=False, attachment=None):
         require(
             "counts" in receipt
             and "selection" in receipt
+            and "repeated_selection" in receipt
             and "source_check" in receipt,
             "incomplete audit",
         )

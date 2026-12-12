@@ -1,6 +1,6 @@
 {
   "schema_id": "evidence_release.v1",
-  "release": "2026-12-12",
+  "release": "2026-12-12.2",
   "scope": {
     "mode": "public_research",
     "holdout": false,
@@ -61,11 +61,25 @@
     "evidence/review_grid.json": "738dfec335d64d1fce69f8e28e3de2ee2bdbb7e468f56d07784d4478895f0f46",
     "evidence/source_pairs.json": "49f808932fd33ab4363ac071a00094deea670d6a1c17e865107dc995bbde87df",
     "evidence/verify.py": "f4279073d2d15e1984267ba4f0123c3011b3b3e6b1089be9d88676b68a38dd10",
-    "selection/README.md": "00cac43be6ab5e8da98ea92149d28e3698705ba4fb3f553a49811960988a40cc",
+    "selection/README.md": "88fb8b11272817cadc5ad57c49447740ffd44102d57af4bfdd88e5829d0c07c2",
+    "selection/REPEATS.md": "775faa3c14b7f4fcab9c40a079d1ea59cff2a2709ac8d423f700e32fa059b64f",
+    "selection/SAMPLING.md": "7a1d977c4d2e0c132166156c71f034372be176494dea881fdc13373b3e0c6fdc",
+    "selection/draws.py": "3e55307d60978835c14de776e9e8c9436250ebe8592a60f9b36e9e4e211b1831",
     "selection/grid.json": "e49a10d64672d3a1a166ac386320a9f0d7e04d950389667a678643eea37a3aaf",
     "selection/measure.py": "55e79b8b3ff65ac174588ac38d41eac196706b6802c29e5aef3bd376006b6539",
     "selection/observations.jsonl": "33465dda84223f59cbd91a248f7179c917de12687fc2b37b2d55c6558c1c829b",
+    "selection/repeated_results.json": "2de637a811736af4da3481cd41f74e6a0720f6fae245c493e86c71324a4fa754",
     "selection/results.json": "ca355eecdebad3bc383a219ed6d586a8364b42f2d662477f1f8e001e8a78cefd",
-    "selection/retries.jsonl": "46b7f54d6cab7d8736ad3b5316cb1f6a9a5a85bed03a1a4daf1e766fdf1e03c9"
-  }
+    "selection/retries.jsonl": "46b7f54d6cab7d8736ad3b5316cb1f6a9a5a85bed03a1a4daf1e766fdf1e03c9",
+    "selection/round-1.jsonl": "4ca9a4afa27429bca681fc6e4708d7362d5768a9c9d278a934c047fb8cec9145",
+    "selection/round-2.jsonl": "528bc906772cfc6e232220eb37e1daca188d097a75cd8207217a7c70c1f8cdfd",
+    "selection/round-3.jsonl": "4c1d72e3c4c032a3a146a495e6c468d55558e2a71782e6896f0e952ca2d1947f",
+    "selection/round-4.jsonl": "ba9c23c2e3727e97bf4c14a50e772cae069dda84bddb38f7eba1bf6716b1352c",
+    "selection/round-5.jsonl": "25cc92222926edb1c2acbd97548d353f58403dd1d18539b6e1a24f27a2cc1f16",
+    "selection/sampling_grid.json": "579f3b6b7e400f5c86448ba0a76365b13cfae2bc91df5f7a73ebb50d5675f8fc",
+    "selection/trial_grid.json": "6fb6dfe02264ed9d777fe7072ace95d2767b63931c406e1140eb37c6d08b04c0",
+    "selection/trial_retries.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "selection/trials.py": "6d17797eb723a419e05d49940db5f35d4fabd6c2a7bcd1e6f4924332670deed8"
+  },
+  "sample_report_sha256": "a8d741f7980f3e3a0c6cf31efa9279c04530e65b60477156ee169a31eb214e5d"
 }

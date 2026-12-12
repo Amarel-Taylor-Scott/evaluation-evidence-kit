@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Bad Investigator Problem"
+  short_description: "Keep the benchmark scope and evidence units clear"
+  default_prompt: "Use $teleion-benchmark-direction to review the proposed scope against Taylor’s latest benchmark decisions."
