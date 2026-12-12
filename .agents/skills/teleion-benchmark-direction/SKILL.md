@@ -14,3 +14,13 @@ When planning scale, separate the long-term goal of millions of authentic tasks 
 Offer a fixed reference plus matched random sets. Keep set count, question count, rounds and seed configurable. Separate replay from fresh inference. Show overlap, ranges and unique coverage. Version rules by date, protect unseen cases from feedback and require a comparison before claiming improvement. Compare systems on the same recorded draw. Average repeated attempts within task, then tasks within matter. Keep per-track averages, stability, missing answers and critical errors visible. Forecast extra work from accepted originals, hours, review backlog and costs. A faster model alone cannot establish review capacity.
 
 Use $teleion-benchmark-provenance for records and metrics and $teleion-claims-review for public claims. If a draft drifts, correct the source, regenerate the affected copies and rerun checks. Never repin an unreviewed change. In the funding workspace run python3 browser/check_copy.py. In the public kit run python3 check.py. Do not treat a planning choice as permanent owner direction. Leave declarations, human verification and submission to Taylor.
+
+### Who needs the answer?
+
+Start with the decision facing the person using the system. Migrant Worker Protection covers the whole migration journey and everyone involved. Include workers themselves, families, peers, community organizations, NGOs, unions, legal aid, consulates, platforms, recruiters, employers, regulators, investigators, researchers and technology partners. Follow new roles and situations where the original evidence leads. No single fee, loan, contract or stakeholder defines the benchmark.
+
+For each task identify what the person wants, what they can see at that point, what they can safely do and which action requires authority or consent. Record language, jurisdiction, date and stage. Score usefulness for that person alongside accuracy. Keep absent combinations visible. Never invent a different speaker or exchange to populate a missing group.
+
+### Which models belong in current comparisons?
+
+Search current releases across providers and open weights before every pilot, including preliminary runs. Prioritize current frontier models and verify access using the same permitted originals. Keep blocked requests and invalid outputs visible. Do not fall back to Qwen 2.5, the original Qwen 3 generation or another stale model when capacity is limited. Preserve prior results as historical diagnostics. Keep retrieval controls and agent results distinct. Never pay for a new service or change an account without authority.
