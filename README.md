@@ -2,9 +2,11 @@
 
 **Can another reviewer reproduce the number in the report?**
 
-This repository shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). The benchmark is **PIU-Bench** (Practical Investigative Understanding in Thinking Systems). Its first application is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/investigation/) that anyone can check.
+In the [DueCare study](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md), automated reviewers found a protective step in all 20 replies to four advice questions with a briefing. They also flagged 5 of those same replies for potentially harmful advice. Checking that result means tracing both judgments to the same reply. [Reproduce the DueCare tables](https://github.com/Amarel-Taylor-Scott/duecare-research/tree/main/evidence).
 
-[Verification tables for the new DueCare paper](https://github.com/Amarel-Taylor-Scott/duecare-research/tree/main/evidence) · [North Star](NORTH_STAR.md) · [Study designs and research](docs/DESIGN_CHOICES.md) · [30 projects compared](docs/FRAMEWORKS.md) · [Maintenance](docs/MAINTENANCE.md)
+This kit shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). The benchmark is **PIU-Bench** (Practical Investigative Understanding in Thinking Systems). Its first application is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/investigation/) that anyone can check.
+
+[How PIU-Bench will compare repeated runs](PROGRAM.md#how-to-read-repeated-scores) · [North Star](NORTH_STAR.md) · [Study designs and research](docs/DESIGN_CHOICES.md) · [30 projects compared](docs/FRAMEWORKS.md) · [Maintenance](docs/MAINTENANCE.md)
 
 [Replay the fixed set or draw random sets](selection/SAMPLING.md) · [Check the design against 14 failure modes](DESIGN.md)
 
