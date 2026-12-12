@@ -2,9 +2,9 @@
 
 **Can another reviewer reproduce the number in the report?**
 
-This repository shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). Our first benchmark is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/investigation/) that anyone can check.
+This repository shows how to trace a result to an original file, record failed requests and stop a release when the evidence changes. The kit supports [The Bad Investigator Problem](PROGRAM.md). The benchmark is **PIU-Bench** (Practical Investigative Understanding in Thinking Systems). Its first application is Migrant Worker Protection. We start with [public measurements](https://benchmarks.teleionlabs.com/investigation/) that anyone can check.
 
-[North Star](NORTH_STAR.md) · [Study designs and research](docs/DESIGN_CHOICES.md) · [30 projects compared](docs/FRAMEWORKS.md) · [Maintenance](docs/MAINTENANCE.md)
+[Verification tables for the new DueCare paper](https://github.com/Amarel-Taylor-Scott/duecare-research/tree/main/evidence) · [North Star](NORTH_STAR.md) · [Study designs and research](docs/DESIGN_CHOICES.md) · [30 projects compared](docs/FRAMEWORKS.md) · [Maintenance](docs/MAINTENANCE.md)
 
 [Replay the fixed set or draw random sets](selection/SAMPLING.md) · [Check the design against 14 failure modes](DESIGN.md)
 
